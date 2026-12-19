@@ -1,0 +1,167 @@
+{
+  "start": "2026-12-20T01:26:58+08:00",
+  "finish": "2026-12-20T01:27:16+08:00",
+  "state": {
+    "main": true
+  },
+  "changes": {
+    "main": "正常"
+  },
+  "sites": {
+    "main": {
+      "ok": true,
+      "attempts": 1,
+      "previousErrors": [],
+      "observed": {
+        "addresses": [
+          "185.199.108.153",
+          "185.199.109.153",
+          "185.199.110.153",
+          "185.199.111.153",
+          "2606:50c0:8000::153",
+          "2606:50c0:8001::153",
+          "2606:50c0:8002::153",
+          "2606:50c0:8003::153"
+        ],
+        "tls": "TLSv1.3",
+        "certificateExpires": "2027-02-26T23:45:44+00:00",
+        "resources": [
+          {
+            "file": "index.html",
+            "status": 200,
+            "bytes": 79280,
+            "ms": 206
+          },
+          {
+            "file": "mobile-r1/art-academy.webp",
+            "status": 200,
+            "bytes": 20172,
+            "ms": 210
+          },
+          {
+            "file": "mobile-r1/art-blink.webp",
+            "status": 200,
+            "bytes": 8188,
+            "ms": 219
+          },
+          {
+            "file": "mobile-r1/art-classroom.webp",
+            "status": 200,
+            "bytes": 56600,
+            "ms": 201
+          },
+          {
+            "file": "mobile-r1/art-cloud.webp",
+            "status": 200,
+            "bytes": 1386,
+            "ms": 184
+          },
+          {
+            "file": "mobile-r1/art-lab.webp",
+            "status": 200,
+            "bytes": 19600,
+            "ms": 115
+          },
+          {
+            "file": "mobile-r1/art-labroom.webp",
+            "status": 200,
+            "bytes": 72830,
+            "ms": 164
+          },
+          {
+            "file": "mobile-r1/art-library.webp",
+            "status": 200,
+            "bytes": 15620,
+            "ms": 177
+          },
+          {
+            "file": "mobile-r1/art-park.webp",
+            "status": 200,
+            "bytes": 83526,
+            "ms": 235
+          },
+          {
+            "file": "mobile-r1/art-reading.webp",
+            "status": 200,
+            "bytes": 84788,
+            "ms": 166
+          },
+          {
+            "file": "mobile-r1/art-robot.webp",
+            "status": 200,
+            "bytes": 8192,
+            "ms": 111
+          },
+          {
+            "file": "mobile-r1/art-student.webp",
+            "status": 200,
+            "bytes": 2752,
+            "ms": 120
+          },
+          {
+            "file": "mobile-r1/art-title.webp",
+            "status": 200,
+            "bytes": 19686,
+            "ms": 134
+          },
+          {
+            "file": "mobile-r1/fruit-00-half.webp",
+            "status": 200,
+            "bytes": 2438,
+            "ms": 140
+          },
+          {
+            "file": "mobile-r1/fruit-atlas.webp",
+            "status": 200,
+            "bytes": 132272,
+            "ms": 150
+          },
+          {
+            "file": "mobile-r1/fruit-kitchen.webp",
+            "status": 200,
+            "bytes": 52524,
+            "ms": 121
+          },
+          {
+            "file": "mobile-r1/fruit.js",
+            "status": 200,
+            "bytes": 25136,
+            "ms": 121
+          },
+          {
+            "file": "mobile-r1/runner.js",
+            "status": 200,
+            "bytes": 874550,
+            "ms": 172
+          }
+        ],
+        "elapsedMs": 731,
+        "browser": [
+          {
+            "width": 390,
+            "height": 844,
+            "doors": [
+              "01AI校园跑酷",
+              "02校园冒险记",
+              "03水果切切乐"
+            ],
+            "scores": [],
+            "progress": null,
+            "feedback": [
+              "20/20",
+              "20/20",
+              "20/20",
+              "20/20",
+              "20/20"
+            ],
+            "resources": 11,
+            "scriptErrors": [],
+            "httpErrors": [],
+            "outside": [],
+            "githubBlocked": false
+          }
+        ]
+      }
+    }
+  }
+}
