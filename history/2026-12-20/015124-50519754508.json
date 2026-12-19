@@ -1,0 +1,234 @@
+{
+  "start": "2026-12-20T01:51:24+08:00",
+  "finish": "2026-12-20T01:51:43+08:00",
+  "state": {
+    "main": true
+  },
+  "changes": {
+    "main": "持续"
+  },
+  "certificateWarnings": {
+    "main": 0
+  },
+  "sites": {
+    "main": {
+      "ok": true,
+      "attempts": 1,
+      "previousErrors": [],
+      "observed": {
+        "addresses": [
+          "185.199.108.153",
+          "185.199.109.153",
+          "185.199.110.153",
+          "185.199.111.153",
+          "2606:50c0:8000::153",
+          "2606:50c0:8001::153",
+          "2606:50c0:8002::153",
+          "2606:50c0:8003::153"
+        ],
+        "tls": "TLSv1.3",
+        "certificateExpires": "2027-02-26T23:45:44+00:00",
+        "certificateEdges": [
+          {
+            "address": "185.199.108.153",
+            "host": "ljwzycdlltx-lab.github.io",
+            "tls": "TLSv1.3",
+            "verified": true,
+            "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+            "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+            "issuer": {
+              "countryName": "US",
+              "organizationName": "Let's Encrypt",
+              "commonName": "YR2"
+            },
+            "validFrom": "2026-11-28T23:45:45+00:00",
+            "expires": "2027-02-26T23:45:44+00:00"
+          },
+          {
+            "address": "185.199.109.153",
+            "host": "ljwzycdlltx-lab.github.io",
+            "tls": "TLSv1.3",
+            "verified": true,
+            "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+            "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+            "issuer": {
+              "countryName": "US",
+              "organizationName": "Let's Encrypt",
+              "commonName": "YR2"
+            },
+            "validFrom": "2026-11-28T23:45:45+00:00",
+            "expires": "2027-02-26T23:45:44+00:00"
+          },
+          {
+            "address": "185.199.110.153",
+            "host": "ljwzycdlltx-lab.github.io",
+            "tls": "TLSv1.3",
+            "verified": true,
+            "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+            "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+            "issuer": {
+              "countryName": "US",
+              "organizationName": "Let's Encrypt",
+              "commonName": "YR2"
+            },
+            "validFrom": "2026-11-28T23:45:45+00:00",
+            "expires": "2027-02-26T23:45:44+00:00"
+          },
+          {
+            "address": "185.199.111.153",
+            "host": "ljwzycdlltx-lab.github.io",
+            "tls": "TLSv1.3",
+            "verified": true,
+            "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+            "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+            "issuer": {
+              "countryName": "US",
+              "organizationName": "Let's Encrypt",
+              "commonName": "YR2"
+            },
+            "validFrom": "2026-11-28T23:45:45+00:00",
+            "expires": "2027-02-26T23:45:44+00:00"
+          }
+        ],
+        "certificateStatus": "仍出示基线证书，尚未实测换证",
+        "certificateWarningDays": 0,
+        "resources": [
+          {
+            "file": "index.html",
+            "status": 200,
+            "bytes": 79280,
+            "ms": 148
+          },
+          {
+            "file": "mobile-r1/art-academy.webp",
+            "status": 200,
+            "bytes": 20172,
+            "ms": 127
+          },
+          {
+            "file": "mobile-r1/art-blink.webp",
+            "status": 200,
+            "bytes": 8188,
+            "ms": 124
+          },
+          {
+            "file": "mobile-r1/art-classroom.webp",
+            "status": 200,
+            "bytes": 56600,
+            "ms": 136
+          },
+          {
+            "file": "mobile-r1/art-cloud.webp",
+            "status": 200,
+            "bytes": 1386,
+            "ms": 155
+          },
+          {
+            "file": "mobile-r1/art-lab.webp",
+            "status": 200,
+            "bytes": 19600,
+            "ms": 89
+          },
+          {
+            "file": "mobile-r1/art-labroom.webp",
+            "status": 200,
+            "bytes": 72830,
+            "ms": 96
+          },
+          {
+            "file": "mobile-r1/art-library.webp",
+            "status": 200,
+            "bytes": 15620,
+            "ms": 89
+          },
+          {
+            "file": "mobile-r1/art-park.webp",
+            "status": 200,
+            "bytes": 83526,
+            "ms": 129
+          },
+          {
+            "file": "mobile-r1/art-reading.webp",
+            "status": 200,
+            "bytes": 84788,
+            "ms": 97
+          },
+          {
+            "file": "mobile-r1/art-robot.webp",
+            "status": 200,
+            "bytes": 8192,
+            "ms": 62
+          },
+          {
+            "file": "mobile-r1/art-student.webp",
+            "status": 200,
+            "bytes": 2752,
+            "ms": 88
+          },
+          {
+            "file": "mobile-r1/art-title.webp",
+            "status": 200,
+            "bytes": 19686,
+            "ms": 96
+          },
+          {
+            "file": "mobile-r1/fruit-00-half.webp",
+            "status": 200,
+            "bytes": 2438,
+            "ms": 76
+          },
+          {
+            "file": "mobile-r1/fruit-atlas.webp",
+            "status": 200,
+            "bytes": 132272,
+            "ms": 88
+          },
+          {
+            "file": "mobile-r1/fruit-kitchen.webp",
+            "status": 200,
+            "bytes": 52524,
+            "ms": 95
+          },
+          {
+            "file": "mobile-r1/fruit.js",
+            "status": 200,
+            "bytes": 25136,
+            "ms": 70
+          },
+          {
+            "file": "mobile-r1/runner.js",
+            "status": 200,
+            "bytes": 874550,
+            "ms": 169
+          }
+        ],
+        "elapsedMs": 586,
+        "browser": [
+          {
+            "width": 390,
+            "height": 844,
+            "doors": [
+              "01AI校园跑酷",
+              "02校园冒险记",
+              "03水果切切乐"
+            ],
+            "scores": [],
+            "progress": null,
+            "feedback": [
+              "20/20",
+              "20/20",
+              "20/20",
+              "20/20",
+              "20/20"
+            ],
+            "resources": 11,
+            "scriptErrors": [],
+            "httpErrors": [],
+            "outside": [],
+            "githubBlocked": false
+          }
+        ]
+      }
+    }
+  }
+}

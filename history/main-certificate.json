@@ -1,0 +1,68 @@
+{
+  "checked": "2026-12-20T01:51:43+08:00",
+  "status": "仍出示基线证书，尚未实测换证",
+  "minimumExpiry": "2027-02-26T23:45:44+00:00",
+  "warningDays": 0,
+  "edges": [
+    {
+      "address": "185.199.108.153",
+      "host": "ljwzycdlltx-lab.github.io",
+      "tls": "TLSv1.3",
+      "verified": true,
+      "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+      "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+      "issuer": {
+        "countryName": "US",
+        "organizationName": "Let's Encrypt",
+        "commonName": "YR2"
+      },
+      "validFrom": "2026-11-28T23:45:45+00:00",
+      "expires": "2027-02-26T23:45:44+00:00"
+    },
+    {
+      "address": "185.199.109.153",
+      "host": "ljwzycdlltx-lab.github.io",
+      "tls": "TLSv1.3",
+      "verified": true,
+      "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+      "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+      "issuer": {
+        "countryName": "US",
+        "organizationName": "Let's Encrypt",
+        "commonName": "YR2"
+      },
+      "validFrom": "2026-11-28T23:45:45+00:00",
+      "expires": "2027-02-26T23:45:44+00:00"
+    },
+    {
+      "address": "185.199.110.153",
+      "host": "ljwzycdlltx-lab.github.io",
+      "tls": "TLSv1.3",
+      "verified": true,
+      "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+      "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+      "issuer": {
+        "countryName": "US",
+        "organizationName": "Let's Encrypt",
+        "commonName": "YR2"
+      },
+      "validFrom": "2026-11-28T23:45:45+00:00",
+      "expires": "2027-02-26T23:45:44+00:00"
+    },
+    {
+      "address": "185.199.111.153",
+      "host": "ljwzycdlltx-lab.github.io",
+      "tls": "TLSv1.3",
+      "verified": true,
+      "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+      "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+      "issuer": {
+        "countryName": "US",
+        "organizationName": "Let's Encrypt",
+        "commonName": "YR2"
+      },
+      "validFrom": "2026-11-28T23:45:45+00:00",
+      "expires": "2027-02-26T23:45:44+00:00"
+    }
+  ]
+}
