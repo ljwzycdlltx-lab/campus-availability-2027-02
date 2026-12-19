@@ -1,0 +1,51 @@
+name: Campus availability
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0,12 * 12,1,2 *'
+    - cron: '0 6 20-28 2 *'
+    - cron: '0 18 19-27 2 *'
+    - cron: '59 15 28 2 *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: campus-checks
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - id: window
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLANNED: ${{ github.event.schedule }}
+        run: |
+          if [ "$(date -u +%s)" -ge 1803830400 ] || [ "$PLANNED" = '59 15 28 2 *' ]; then
+            for file in watchdog.yml check.yml; do gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/$file/disable"; done
+            echo 'active=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'active=true' >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.window.outputs.active == 'true'
+        uses: actions/checkout@v4
+      - if: steps.window.outputs.active == 'true'
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - if: steps.window.outputs.active == 'true'
+        run: python3 check.py --selftest
+      - id: observe
+        if: steps.window.outputs.active == 'true'
+        run: python3 check.py
+      - if: steps.window.outputs.active == 'true'
+        run: |
+          git config user.name "Campus status recorder"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- history/
+          git commit -m "Record measured site availability for run $GITHUB_RUN_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - if: steps.observe.outputs.notify == 'true'
+        run: |
+          echo "::error::New campus site incident. See measured errors, retry count, other entrance and recovery guidance in the run summary."
+          exit 1

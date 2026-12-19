@@ -1,0 +1,30 @@
+name: Campus monitor heartbeat
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '40 2,14 * 12,1,2 *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: campus-checks
+  cancel-in-progress: false
+jobs:
+  heartbeat:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - id: window
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%s)" -ge 1803830400 ]; then
+            for file in check.yml watchdog.yml; do gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/$file/disable"; done
+            echo 'active=false' >> "$GITHUB_OUTPUT"
+          else echo 'active=true' >> "$GITHUB_OUTPUT"; fi
+      - if: steps.window.outputs.active == 'true'
+        uses: actions/checkout@v4
+      - if: steps.window.outputs.active == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 heartbeat.py
