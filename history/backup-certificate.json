@@ -1,0 +1,38 @@
+{
+  "checked": "2026-12-20T01:58:11+08:00",
+  "status": "已校验主机名、有效期和信任链",
+  "minimumExpiry": "2027-03-19T23:59:59+00:00",
+  "warningDays": 0,
+  "edges": [
+    {
+      "address": "13.52.188.95",
+      "host": "ai-campus-adventure-backup-2027.netlify.app",
+      "tls": "TLSv1.3",
+      "verified": true,
+      "fingerprint": "bc3a8134c21a842e64ea34d488826dd2ba50f59a3bcbaed1e6b71a4242de1478",
+      "serial": "0CD5D0AFB0611B5BD9D692535C0CA7C4",
+      "issuer": {
+        "countryName": "US",
+        "organizationName": "DigiCert Inc",
+        "commonName": "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+      },
+      "validFrom": "2026-02-16T00:00:00+00:00",
+      "expires": "2027-03-19T23:59:59+00:00"
+    },
+    {
+      "address": "52.52.192.191",
+      "host": "ai-campus-adventure-backup-2027.netlify.app",
+      "tls": "TLSv1.3",
+      "verified": true,
+      "fingerprint": "bc3a8134c21a842e64ea34d488826dd2ba50f59a3bcbaed1e6b71a4242de1478",
+      "serial": "0CD5D0AFB0611B5BD9D692535C0CA7C4",
+      "issuer": {
+        "countryName": "US",
+        "organizationName": "DigiCert Inc",
+        "commonName": "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+      },
+      "validFrom": "2026-02-16T00:00:00+00:00",
+      "expires": "2027-03-19T23:59:59+00:00"
+    }
+  ]
+}
