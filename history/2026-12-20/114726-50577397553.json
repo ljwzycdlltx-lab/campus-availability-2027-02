@@ -1,0 +1,422 @@
+{
+  "start": "2026-12-20T11:47:26+08:00",
+  "finish": "2026-12-20T11:47:37+08:00",
+  "state": {
+    "main": true,
+    "backup": true
+  },
+  "changes": {
+    "main": "持续",
+    "backup": "持续"
+  },
+  "certificateWarnings": {
+    "main": 0,
+    "backup": 0
+  },
+  "sites": {
+    "main": {
+      "ok": true,
+      "attempts": 1,
+      "previousErrors": [],
+      "observed": {
+        "addresses": [
+          "185.199.108.153",
+          "185.199.109.153",
+          "185.199.110.153",
+          "185.199.111.153",
+          "2606:50c0:8000::153",
+          "2606:50c0:8001::153",
+          "2606:50c0:8002::153",
+          "2606:50c0:8003::153"
+        ],
+        "tls": "TLSv1.3",
+        "certificateExpires": "2027-02-26T23:45:44+00:00",
+        "certificateEdges": [
+          {
+            "address": "185.199.108.153",
+            "host": "ljwzycdlltx-lab.github.io",
+            "tls": "TLSv1.3",
+            "verified": true,
+            "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+            "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+            "issuer": {
+              "countryName": "US",
+              "organizationName": "Let's Encrypt",
+              "commonName": "YR2"
+            },
+            "validFrom": "2026-11-28T23:45:45+00:00",
+            "expires": "2027-02-26T23:45:44+00:00"
+          },
+          {
+            "address": "185.199.109.153",
+            "host": "ljwzycdlltx-lab.github.io",
+            "tls": "TLSv1.3",
+            "verified": true,
+            "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+            "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+            "issuer": {
+              "countryName": "US",
+              "organizationName": "Let's Encrypt",
+              "commonName": "YR2"
+            },
+            "validFrom": "2026-11-28T23:45:45+00:00",
+            "expires": "2027-02-26T23:45:44+00:00"
+          },
+          {
+            "address": "185.199.110.153",
+            "host": "ljwzycdlltx-lab.github.io",
+            "tls": "TLSv1.3",
+            "verified": true,
+            "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+            "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+            "issuer": {
+              "countryName": "US",
+              "organizationName": "Let's Encrypt",
+              "commonName": "YR2"
+            },
+            "validFrom": "2026-11-28T23:45:45+00:00",
+            "expires": "2027-02-26T23:45:44+00:00"
+          },
+          {
+            "address": "185.199.111.153",
+            "host": "ljwzycdlltx-lab.github.io",
+            "tls": "TLSv1.3",
+            "verified": true,
+            "fingerprint": "8be57550d63d668c077e57efa67a7f2be66118f3ecf5e29f92720e69e68a055a",
+            "serial": "06B0446A26F1B7441C713678BEBF6D5E4C65",
+            "issuer": {
+              "countryName": "US",
+              "organizationName": "Let's Encrypt",
+              "commonName": "YR2"
+            },
+            "validFrom": "2026-11-28T23:45:45+00:00",
+            "expires": "2027-02-26T23:45:44+00:00"
+          }
+        ],
+        "certificateStatus": "仍出示基线证书，尚未实测换证",
+        "certificateWarningDays": 0,
+        "resources": [
+          {
+            "file": "index.html",
+            "status": 200,
+            "bytes": 79280,
+            "ms": 281
+          },
+          {
+            "file": "mobile-r1/art-academy.webp",
+            "status": 200,
+            "bytes": 20172,
+            "ms": 249
+          },
+          {
+            "file": "mobile-r1/art-blink.webp",
+            "status": 200,
+            "bytes": 8188,
+            "ms": 254
+          },
+          {
+            "file": "mobile-r1/art-classroom.webp",
+            "status": 200,
+            "bytes": 56600,
+            "ms": 311
+          },
+          {
+            "file": "mobile-r1/art-cloud.webp",
+            "status": 200,
+            "bytes": 1386,
+            "ms": 257
+          },
+          {
+            "file": "mobile-r1/art-lab.webp",
+            "status": 200,
+            "bytes": 19600,
+            "ms": 149
+          },
+          {
+            "file": "mobile-r1/art-labroom.webp",
+            "status": 200,
+            "bytes": 72830,
+            "ms": 176
+          },
+          {
+            "file": "mobile-r1/art-library.webp",
+            "status": 200,
+            "bytes": 15620,
+            "ms": 149
+          },
+          {
+            "file": "mobile-r1/art-park.webp",
+            "status": 200,
+            "bytes": 83526,
+            "ms": 200
+          },
+          {
+            "file": "mobile-r1/art-reading.webp",
+            "status": 200,
+            "bytes": 84788,
+            "ms": 150
+          },
+          {
+            "file": "mobile-r1/art-robot.webp",
+            "status": 200,
+            "bytes": 8192,
+            "ms": 121
+          },
+          {
+            "file": "mobile-r1/art-student.webp",
+            "status": 200,
+            "bytes": 2752,
+            "ms": 138
+          },
+          {
+            "file": "mobile-r1/art-title.webp",
+            "status": 200,
+            "bytes": 19686,
+            "ms": 123
+          },
+          {
+            "file": "mobile-r1/fruit-00-half.webp",
+            "status": 200,
+            "bytes": 2438,
+            "ms": 108
+          },
+          {
+            "file": "mobile-r1/fruit-atlas.webp",
+            "status": 200,
+            "bytes": 132272,
+            "ms": 151
+          },
+          {
+            "file": "mobile-r1/fruit-kitchen.webp",
+            "status": 200,
+            "bytes": 52524,
+            "ms": 209
+          },
+          {
+            "file": "mobile-r1/fruit.js",
+            "status": 200,
+            "bytes": 25136,
+            "ms": 175
+          },
+          {
+            "file": "mobile-r1/runner.js",
+            "status": 200,
+            "bytes": 874550,
+            "ms": 274
+          }
+        ],
+        "elapsedMs": 1018,
+        "browser": [
+          {
+            "width": 390,
+            "height": 844,
+            "doors": [
+              "01AI校园跑酷",
+              "02校园冒险记",
+              "03水果切切乐"
+            ],
+            "scores": [],
+            "progress": null,
+            "feedback": [
+              "20/20",
+              "20/20",
+              "20/20",
+              "20/20",
+              "20/20"
+            ],
+            "resources": 11,
+            "scriptErrors": [],
+            "httpErrors": [],
+            "outside": [],
+            "githubBlocked": false
+          }
+        ]
+      }
+    },
+    "backup": {
+      "ok": true,
+      "attempts": 1,
+      "previousErrors": [],
+      "observed": {
+        "addresses": [
+          "18.208.88.157",
+          "2600:1f18:16e:df01::258",
+          "2600:1f18:16e:df01::259",
+          "98.84.224.111"
+        ],
+        "tls": "TLSv1.3",
+        "certificateExpires": "2027-03-19T23:59:59+00:00",
+        "certificateEdges": [
+          {
+            "address": "18.208.88.157",
+            "host": "ai-campus-adventure-backup-2027.netlify.app",
+            "tls": "TLSv1.3",
+            "verified": true,
+            "fingerprint": "bc3a8134c21a842e64ea34d488826dd2ba50f59a3bcbaed1e6b71a4242de1478",
+            "serial": "0CD5D0AFB0611B5BD9D692535C0CA7C4",
+            "issuer": {
+              "countryName": "US",
+              "organizationName": "DigiCert Inc",
+              "commonName": "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+            },
+            "validFrom": "2026-02-16T00:00:00+00:00",
+            "expires": "2027-03-19T23:59:59+00:00"
+          },
+          {
+            "address": "98.84.224.111",
+            "host": "ai-campus-adventure-backup-2027.netlify.app",
+            "tls": "TLSv1.3",
+            "verified": true,
+            "fingerprint": "bc3a8134c21a842e64ea34d488826dd2ba50f59a3bcbaed1e6b71a4242de1478",
+            "serial": "0CD5D0AFB0611B5BD9D692535C0CA7C4",
+            "issuer": {
+              "countryName": "US",
+              "organizationName": "DigiCert Inc",
+              "commonName": "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+            },
+            "validFrom": "2026-02-16T00:00:00+00:00",
+            "expires": "2027-03-19T23:59:59+00:00"
+          }
+        ],
+        "certificateStatus": "已校验主机名、有效期和信任链",
+        "certificateWarningDays": 0,
+        "resources": [
+          {
+            "file": "index.html",
+            "status": 200,
+            "bytes": 79280,
+            "ms": 628
+          },
+          {
+            "file": "mobile-r1/art-academy.webp",
+            "status": 200,
+            "bytes": 20172,
+            "ms": 490
+          },
+          {
+            "file": "mobile-r1/art-blink.webp",
+            "status": 200,
+            "bytes": 8188,
+            "ms": 503
+          },
+          {
+            "file": "mobile-r1/art-classroom.webp",
+            "status": 200,
+            "bytes": 56600,
+            "ms": 582
+          },
+          {
+            "file": "mobile-r1/art-cloud.webp",
+            "status": 200,
+            "bytes": 1386,
+            "ms": 464
+          },
+          {
+            "file": "mobile-r1/art-lab.webp",
+            "status": 200,
+            "bytes": 19600,
+            "ms": 286
+          },
+          {
+            "file": "mobile-r1/art-labroom.webp",
+            "status": 200,
+            "bytes": 72830,
+            "ms": 441
+          },
+          {
+            "file": "mobile-r1/art-library.webp",
+            "status": 200,
+            "bytes": 15620,
+            "ms": 347
+          },
+          {
+            "file": "mobile-r1/art-park.webp",
+            "status": 200,
+            "bytes": 83526,
+            "ms": 372
+          },
+          {
+            "file": "mobile-r1/art-reading.webp",
+            "status": 200,
+            "bytes": 84788,
+            "ms": 366
+          },
+          {
+            "file": "mobile-r1/art-robot.webp",
+            "status": 200,
+            "bytes": 8192,
+            "ms": 244
+          },
+          {
+            "file": "mobile-r1/art-student.webp",
+            "status": 200,
+            "bytes": 2752,
+            "ms": 303
+          },
+          {
+            "file": "mobile-r1/art-title.webp",
+            "status": 200,
+            "bytes": 19686,
+            "ms": 274
+          },
+          {
+            "file": "mobile-r1/fruit-00-half.webp",
+            "status": 200,
+            "bytes": 2438,
+            "ms": 241
+          },
+          {
+            "file": "mobile-r1/fruit-atlas.webp",
+            "status": 200,
+            "bytes": 132272,
+            "ms": 407
+          },
+          {
+            "file": "mobile-r1/fruit-kitchen.webp",
+            "status": 200,
+            "bytes": 52524,
+            "ms": 355
+          },
+          {
+            "file": "mobile-r1/fruit.js",
+            "status": 200,
+            "bytes": 25136,
+            "ms": 355
+          },
+          {
+            "file": "mobile-r1/runner.js",
+            "status": 200,
+            "bytes": 874550,
+            "ms": 532
+          }
+        ],
+        "elapsedMs": 1964,
+        "browser": [
+          {
+            "width": 390,
+            "height": 844,
+            "doors": [
+              "01AI校园跑酷",
+              "02校园冒险记",
+              "03水果切切乐"
+            ],
+            "scores": [],
+            "progress": null,
+            "feedback": [
+              "20/20",
+              "20/20",
+              "20/20",
+              "20/20",
+              "20/20"
+            ],
+            "resources": 12,
+            "scriptErrors": [],
+            "httpErrors": [],
+            "outside": [],
+            "githubBlocked": true
+          }
+        ]
+      }
+    }
+  }
+}
