@@ -1,11 +1,11 @@
 {
-  "checked": "2026-12-22T13:40:57+08:00",
+  "checked": "2026-12-23T02:48:10+08:00",
   "status": "已校验主机名、有效期和信任链",
   "minimumExpiry": "2027-03-19T23:59:59+00:00",
   "warningDays": 0,
   "edges": [
     {
-      "address": "18.208.88.157",
+      "address": "13.52.188.95",
       "host": "ai-campus-adventure-backup-2027.netlify.app",
       "tls": "TLSv1.3",
       "verified": true,
@@ -20,7 +20,7 @@
       "expires": "2027-03-19T23:59:59+00:00"
     },
     {
-      "address": "98.84.224.111",
+      "address": "52.52.192.191",
       "host": "ai-campus-adventure-backup-2027.netlify.app",
       "tls": "TLSv1.3",
       "verified": true,
